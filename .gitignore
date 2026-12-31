@@ -1,0 +1,7 @@
+# vivado project
+/vivado_project/
+
+# python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
